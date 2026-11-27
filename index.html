@@ -2,1425 +2,308 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Flux API — Instant P2P File & Text Sharing Between Any Devices</title>
-<meta name="title" content="Flux API — Instant P2P File & Text Sharing Between Any Devices">
-<meta name="description" content="Flux API is a free peer-to-peer sharing tool. Send files, images, audio, links and text between PC, laptop, and mobile — any device to any device — using a QR code or 6-digit pairing code. No login. No server storage. End-to-end, point-to-point encrypted.">
-<meta name="keywords" content="flex api, p2p file sharing, share files between devices, phone to pc file transfer, pc to mobile sharing, cross device file transfer, no login file sharing, webrtc file share, qr code file transfer, secure peer to peer transfer">
+<meta name="description" content="Send files, images, audio, links and text between any two devices with a QR code or 6-digit code. No login, no server storage, encrypted peer-to-peer.">
 <meta name="author" content="Samartha Gs">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://fluxapi.app/">
-<meta name="theme-color" content="#000000">
-
+<meta name="theme-color" content="#0d0f12">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://fluxapi.app/">
-<meta property="og:site_name" content="Flux API">
-<meta property="og:title" content="Flux API — Instant P2P File & Text Sharing Between Any Devices">
-<meta property="og:description" content="Send files, images, audio, links and text between any two devices — PC, laptop, or mobile — using a QR code or pairing code. No login, no server storage, point-to-point encrypted.">
+<meta property="og:title" content="Flux API — Instant P2P File & Text Sharing">
+<meta property="og:description" content="Any device to any device. QR or code pairing. No login, no server storage.">
 <meta property="og:image" content="https://fluxapi.app/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_US">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://fluxapi.app/">
-<meta name="twitter:title" content="Flux API — Instant P2P File & Text Sharing Between Any Devices">
-<meta name="twitter:description" content="Any device to any device. QR or code pairing. No login, no server storage — point-to-point encrypted.">
-<meta name="twitter:image" content="https://fluxapi.app/og-cover.png">
-<meta name="twitter:creator" content="@samarthagsdev">
-
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23000'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia,serif' font-style='normal'%3EF%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23000'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia,serif' font-style='normal'%3EF%3C/text%3E%3C/svg%3E">
-<meta name="application-name" content="Flux API">
-<meta name="apple-mobile-web-app-title" content="Flux API">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Flux API",
-  "alternateName": "Flux API P2P Sharing",
-  "url": "https://fluxapi.app/",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any (Web-based)",
-  "description": "Flux API is a free peer-to-peer sharing tool that lets you send files, images, audio, links and text between any two devices — PC, laptop, or mobile — using a QR code or 6-digit pairing code. No login required, no data stored on any server, point-to-point encrypted transfer.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Samartha Gs"
-  },
-  "featureList": [
-    "Any device to any device transfer (PC to mobile, mobile to PC, mobile to mobile, PC to PC)",
-    "QR code and 6-digit code pairing",
-    "No login or account required",
-    "No server-side data storage",
-    "Point-to-point encrypted WebRTC transfer",
-    "Text, image, audio, video, link and file sharing",
-    "Unlimited file count"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Does Flux API store my files on a server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Flux API transfers everything directly between devices using a point-to-point encrypted connection. Nothing is uploaded to or stored on any server."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need to log in to use Flux API?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No login or account is required. Just create a session on one device and join it from another using a QR code or pairing code."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I share files between any two devices?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Flux API supports PC to mobile, mobile to PC, mobile to mobile, and PC to PC transfers — any device with a modern browser can create or join a session."
-      }
-    }
-  ]
-}
-</script>
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23e8e2d0'/%3E%3Cpath d='M56 14 28 56h20l-4 30 28-42H52z' fill='%230d0f12'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Flux API","url":"https://fluxapi.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (Web-based)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samartha Gs"}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@300;400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-
-:root{
-  --black:#000;
-  --off-black:#0a0a0a;
-  --gray-950:#0f0f0f;
-  --gray-900:#141414;
-  --gray-800:#1c1c1c;
-  --gray-700:#252525;
-  --gray-600:#333;
-  --gray-500:#555;
-  --gray-400:#888;
-  --gray-300:#aaa;
-  --gray-200:#ccc;
-  --gray-100:#e5e5e5;
-  --gray-50:#f5f5f5;
-  --white:#fff;
-  --ok:#22c55e;
-  --warn:#f59e0b;
-  --danger:#ef4444;
-  --mono:'Geist Mono',monospace;
-  --sans:'Geist',sans-serif;
-  --serif:'Instrument Serif',serif;
-  --r:8px;
-}
-
-html{font-size:16px}
-body{
-  font-family:var(--sans);
-  background:var(--black);
-  color:var(--white);
-  min-height:100vh;
-  display:flex;flex-direction:column;
-  overflow-x:hidden;
-}
-
-.wrap{
-  flex:1;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;
-  padding:40px 20px 48px;
-  position:relative;z-index:1;
-}
-
-.hd{
-  display:flex;align-items:center;gap:12px;
-  margin-bottom:28px;user-select:none;
-}
-.hd-logo{
-  font-family:var(--serif);
-  font-size:1.5rem;
-  color:var(--white);
-  
-  letter-spacing:-0.01em;
-}
-.hd-sep{color:var(--gray-700);font-family:var(--mono);font-size:0.75rem}
-.hd-tag{
-  font-family:var(--mono);font-size:0.6rem;
-  letter-spacing:0.2em;text-transform:uppercase;color:var(--gray-500);
-}
-.hd-dot{
-  width:5px;height:5px;border-radius:50%;
-  background:var(--white);
-}
-
-.stage{
-  width:100%;max-width:460px;
-  display:flex;flex-direction:column;
-}
-
-.view{display:none;flex-direction:column;gap:20px}
-.view.active{display:flex}
-
-.lbl{
-  font-family:var(--mono);font-size:0.6rem;
-  letter-spacing:0.18em;text-transform:uppercase;color:var(--gray-500);
-  display:block;margin-bottom:8px;
-}
-.h1{font-family:var(--serif);font-size:2.2rem;font-weight:400;line-height:1.1}
-.h2{font-weight:600;font-size:1.05rem;line-height:1.3}
-.h3{font-weight:400;font-size:0.88rem;color:var(--gray-400);line-height:1.6}
-.mono{font-family:var(--mono)}
-.muted{color:var(--gray-400)}
-.sm{font-size:0.82rem}.xs{font-size:0.71rem}
-.tc{text-align:center}
-.row{display:flex;align-items:center;gap:10px}
-.row-sb{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.col{display:flex;flex-direction:column;gap:8px}
-
-.status-pill{
-  display:inline-flex;align-items:center;gap:7px;
-  padding:5px 11px;border-radius:99px;
-  background:var(--gray-900);border:1px solid var(--gray-800);
-  font-family:var(--mono);font-size:0.63rem;color:var(--gray-400);
-}
-.sdot{width:6px;height:6px;border-radius:50%;flex-shrink:0;transition:background 0.3s}
-.sdot.idle{background:var(--gray-600)}
-.sdot.wait{background:var(--warn)}
-.sdot.live{background:var(--ok)}
-.sdot.err{background:var(--danger)}
-
-.qr-outer{
-  display:inline-flex;
-  border-radius:12px;padding:1px;
-  background:var(--gray-800);
-}
-.qr-inner{
-  background:var(--white);border-radius:11px;padding:16px;
-  display:flex;align-items:center;justify-content:center;
-}
-#qrcode canvas,#qrcode img{display:block}
-
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;
-  gap:7px;padding:10px 16px;
-  border:1px solid var(--gray-700);border-radius:var(--r);
-  background:transparent;color:var(--gray-300);
-  font-family:var(--sans);font-size:0.83rem;font-weight:500;
-  cursor:pointer;transition:all 0.15s ease;
-  text-decoration:none;white-space:nowrap;
-}
-.btn:hover{border-color:var(--gray-500);color:var(--white);background:var(--gray-900)}
-.btn:active{transform:scale(0.97)}
-.btn-w{width:100%}
-.btn-sm{padding:7px 13px;font-size:0.78rem}
-.btn-xs{padding:5px 10px;font-size:0.71rem;gap:5px;border-radius:6px}
-
-.btn-white{
-  background:var(--white);color:var(--black);
-  border-color:transparent;font-weight:600;
-  box-shadow:0 2px 12px rgba(255,255,255,0.12);
-}
-.btn-white:hover{background:var(--gray-100);color:var(--black);border-color:transparent}
-.btn-white:disabled{background:var(--gray-800);color:var(--gray-600);border-color:transparent;cursor:not-allowed;box-shadow:none}
-
-.btn-ghost{background:var(--gray-900)}
-.btn-ghost:hover{border-color:var(--gray-500);color:var(--white);background:var(--gray-800)}
-.btn-danger{color:#ef4444;border-color:rgba(239,68,68,.2)}
-.btn-danger:hover{background:rgba(239,68,68,.06);border-color:#ef4444}
-.btn-ok{color:var(--ok);border-color:rgba(34,197,94,.25)}
-.btn-ok:hover{background:rgba(34,197,94,.06);border-color:var(--ok)}
-.btn-copy{color:var(--gray-200);border-color:var(--gray-700)}
-.btn-copy:hover{color:var(--white);border-color:var(--gray-500)}
-
-.choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.choice-card{
-  display:flex;flex-direction:column;align-items:center;gap:10px;
-  padding:26px 14px;border:1px solid var(--gray-800);border-radius:12px;
-  background:var(--gray-900);cursor:pointer;transition:all .15s;
-  text-align:center;
-}
-.choice-card:hover{border-color:var(--gray-500);background:var(--gray-800);transform:translateY(-2px)}
-.choice-ico{font-size:1.6rem;color:var(--white)}
-.choice-title{font-weight:600;font-size:0.9rem}
-.choice-sub{font-family:var(--mono);font-size:0.62rem;color:var(--gray-500);letter-spacing:.03em;line-height:1.5}
-
-textarea,input.txt-in{
-  width:100%;background:var(--gray-900);
-  border:1px solid var(--gray-800);border-radius:var(--r);
-  color:var(--white);font-family:var(--mono);font-size:0.875rem;line-height:1.7;
-  padding:12px 14px;resize:vertical;outline:none;
-  transition:border-color 0.15s;
-}
-textarea:focus,input.txt-in:focus{border-color:var(--gray-600)}
-textarea::placeholder,input.txt-in::placeholder{color:var(--gray-600)}
-
-.code-input{
-  width:100%;text-align:center;
-  font-family:var(--mono);font-size:1.7rem;letter-spacing:0.5em;
-  padding:16px 10px 16px 16px;
-  background:var(--gray-900);border:1px solid var(--gray-800);border-radius:var(--r);
-  color:var(--white);outline:none;transition:border-color .15s;
-}
-.code-input:focus{border-color:var(--gray-500)}
-
-.divider{height:1px;background:var(--gray-800);margin:4px 0}
-.divider-label{
-  display:flex;align-items:center;gap:10px;
-  font-family:var(--mono);font-size:0.6rem;
-  color:var(--gray-600);text-transform:uppercase;letter-spacing:0.1em;
-  margin:4px 0;
-}
-.divider-label::before,.divider-label::after{content:'';flex:1;height:1px;background:var(--gray-800)}
-
-.tabs{
-  display:flex;background:var(--gray-900);
-  border:1px solid var(--gray-800);border-radius:10px;
-  padding:3px;gap:2px;flex-wrap:wrap;
-}
-.tab-btn{
-  flex:1;padding:8px 6px;
-  border:none;background:transparent;
-  color:var(--gray-500);font-family:var(--sans);
-  font-size:0.7rem;font-weight:500;
-  border-radius:7px;cursor:pointer;
-  transition:all 0.15s;
-  display:flex;align-items:center;justify-content:center;gap:4px;
-  min-width:50px;
-}
-.tab-btn.active{background:var(--gray-800);color:var(--white);border:1px solid var(--gray-700)}
-.tab-btn:hover:not(.active){color:var(--gray-300)}
-.tab-panel{display:none;flex-direction:column;gap:14px}
-.tab-panel.active{display:flex}
-
-.drop-zone{
-  border:1px dashed var(--gray-700);border-radius:var(--r);
-  padding:28px 20px;text-align:center;
-  cursor:pointer;transition:all 0.15s;
-  position:relative;background:var(--gray-900);
-}
-.drop-zone:hover,.drop-zone.drag-over{border-color:var(--gray-400);background:var(--gray-900)}
-.drop-zone input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
-.drop-icon{font-size:1.6rem;color:var(--gray-600);margin-bottom:10px}
-.drop-txt{font-size:0.78rem;color:var(--gray-500);line-height:1.7}
-.drop-txt span{color:var(--gray-200)}
-
-.file-list{display:flex;flex-direction:column;gap:5px;max-height:200px;overflow-y:auto}
-.file-list::-webkit-scrollbar{width:3px}
-.file-list::-webkit-scrollbar-thumb{background:var(--gray-700);border-radius:3px}
-.file-item{
-  display:flex;align-items:center;gap:10px;
-  background:var(--gray-900);border:1px solid var(--gray-800);
-  border-radius:7px;padding:9px 12px;
-}
-.fi-icon{font-size:0.9rem;color:var(--gray-500);width:18px;text-align:center;flex-shrink:0}
-.fi-name{flex:1;font-size:0.76rem;font-family:var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--gray-200)}
-.fi-size{font-size:0.64rem;color:var(--gray-500);font-family:var(--mono);flex-shrink:0}
-.fi-rm{background:none;border:none;color:var(--gray-600);cursor:pointer;padding:4px 6px;border-radius:4px;transition:color 0.15s;line-height:1}
-.fi-rm:hover{color:var(--danger)}
-
-.prog-wrap{display:none;gap:6px;flex-direction:column}
-.prog-wrap.on{display:flex}
-.prog-bar{height:2px;background:var(--gray-800);border-radius:2px;overflow:hidden}
-.prog-fill{height:100%;background:var(--white);border-radius:2px;transition:width .12s;width:0%}
-.prog-txt{font-size:0.65rem;color:var(--gray-500);font-family:var(--mono);text-align:right}
-
-.copy-link-row{
-  display:flex;gap:6px;align-items:center;
-  background:var(--gray-900);border:1px solid var(--gray-800);
-  border-radius:var(--r);padding:9px 12px;
-  width:100%;
-}
-.copy-link-url{
-  flex:1;font-family:var(--mono);font-size:0.68rem;
-  color:var(--gray-500);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
-}
-
-.rcv-list{display:flex;flex-direction:column;gap:10px;max-height:340px;overflow-y:auto;padding-right:2px}
-.rcv-list::-webkit-scrollbar{width:3px}
-.rcv-list::-webkit-scrollbar-track{background:transparent}
-.rcv-list::-webkit-scrollbar-thumb{background:var(--gray-700);border-radius:3px}
-
-.rcv-item{
-  background:var(--gray-900);border:1px solid var(--gray-800);
-  border-radius:10px;padding:16px;
-  animation:slideUp .2s ease both;
-  position:relative;overflow:hidden;
-}
-.rcv-item::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:1px;
-  background:var(--gray-700);
-}
-@keyframes slideUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-
-.rcv-type-badge{
-  display:inline-flex;align-items:center;gap:5px;
-  padding:2px 8px;border-radius:99px;
-  font-size:0.6rem;font-family:var(--mono);
-  letter-spacing:0.08em;
-  border:1px solid var(--gray-700);
-  color:var(--gray-400);background:var(--gray-800);
-  margin-bottom:10px;
-}
-.rcv-content{
-  font-family:var(--mono);font-size:0.82rem;line-height:1.75;
-  color:var(--gray-200);
-  white-space:pre-wrap;word-break:break-word;
-  max-height:200px;overflow-y:auto;
-}
-.rcv-content::-webkit-scrollbar{width:3px}
-.rcv-content::-webkit-scrollbar-thumb{background:var(--gray-700)}
-.rcv-img{max-width:100%;border-radius:8px;margin-top:8px;display:block;border:1px solid var(--gray-800);cursor:zoom-in}
-.rcv-img:hover{opacity:0.85;transition:opacity 0.15s}
-.rcv-actions{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
-.rcv-link{color:var(--gray-200);text-decoration:none;word-break:break-all;font-family:var(--mono);font-size:0.82rem}
-.rcv-link:hover{color:var(--white);text-decoration:underline}
-.rcv-ts{font-size:0.59rem;color:var(--gray-600);font-family:var(--mono);margin-top:10px}
-
-.stats-bar{display:flex;gap:8px;flex-wrap:wrap}
-.stat-chip{
-  display:flex;align-items:center;gap:5px;
-  background:var(--gray-900);border:1px solid var(--gray-800);
-  border-radius:6px;padding:4px 9px;
-  font-family:var(--mono);font-size:0.63rem;color:var(--gray-400);
-}
-.filter-bar{display:flex;gap:5px;flex-wrap:wrap}
-.filter-btn{
-  padding:4px 10px;border-radius:99px;
-  background:transparent;border:1px solid var(--gray-800);
-  color:var(--gray-500);font-family:var(--mono);font-size:0.6rem;
-  cursor:pointer;transition:all 0.15s;letter-spacing:0.05em;
-}
-.filter-btn.on{background:var(--gray-800);border-color:var(--gray-600);color:var(--white)}
-.filter-btn:hover:not(.on){color:var(--gray-300);border-color:var(--gray-700)}
-
-.empty-state{
-  display:flex;flex-direction:column;align-items:center;gap:10px;
-  padding:32px 20px;text-align:center;
-}
-.empty-icon{font-size:1.7rem;color:var(--gray-700)}
-
-.connecting-wrap{
-  display:flex;flex-direction:column;align-items:center;
-  gap:16px;padding:32px 0;text-align:center;
-}
-.spin{animation:spin 1s linear infinite}
-@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-
-.audio-player{
-  background:var(--gray-800);border:1px solid var(--gray-700);
-  border-radius:var(--r);padding:12px;margin-top:8px;
-}
-.audio-player audio{width:100%;outline:none}
-
-.batch-info{
-  background:var(--gray-900);border:1px solid var(--gray-800);
-  border-radius:var(--r);padding:10px 14px;
-  font-family:var(--mono);font-size:0.73rem;color:var(--gray-400);
-  display:flex;align-items:center;gap:8px;
-}
-
-.session-tabs{display:flex;background:var(--gray-900);border:1px solid var(--gray-800);border-radius:10px;padding:3px;gap:2px}
-.session-tab{
-  flex:1;padding:9px 8px;border:none;background:transparent;
-  color:var(--gray-500);font-family:var(--sans);font-size:0.78rem;font-weight:600;
-  border-radius:7px;cursor:pointer;transition:all .15s;
-  display:flex;align-items:center;justify-content:center;gap:6px;
-}
-.session-tab.active{background:var(--gray-800);color:var(--white);border:1px solid var(--gray-700)}
-.session-panel{display:none;flex-direction:column;gap:16px}
-.session-panel.active{display:flex}
-
-footer{
-  position:relative;z-index:1;
-  border-top:1px solid var(--gray-900);
-  padding:14px 16px;
-  display:flex;align-items:center;justify-content:center;gap:8px;
-  flex-wrap:wrap;
-}
-.ft-text{
-  font-family:var(--mono);font-size:0.6rem;
-  color:var(--gray-600);letter-spacing:0.07em;
-  display:flex;align-items:center;gap:5px;
-}
-.ft-sep{color:var(--gray-800)}
-.ft-credit{color:var(--gray-500)}
-.ft-credit b{color:var(--gray-300);font-weight:600}
-
-.toast{
-  position:fixed;bottom:68px;left:50%;
-  transform:translateX(-50%) translateY(12px);
-  background:var(--gray-900);border:1px solid var(--gray-700);
-  border-radius:8px;padding:8px 14px;
-  font-family:var(--mono);font-size:0.75rem;color:var(--white);
-  opacity:0;transition:all .2s;pointer-events:none;z-index:9998;
-  white-space:nowrap;box-shadow:0 8px 32px rgba(0,0,0,.8);
-  display:flex;align-items:center;gap:7px;
-}
-.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
-
-.lightbox{
-  display:none;position:fixed;inset:0;
-  background:rgba(0,0,0,0.96);z-index:10000;
-  align-items:center;justify-content:center;cursor:zoom-out;
-  flex-direction:column;gap:16px;
-}
-.lightbox.on{display:flex}
-.lightbox img{max-width:94vw;max-height:88vh;border-radius:6px}
-.lightbox-close{
-  position:fixed;top:20px;right:20px;
-  width:36px;height:36px;border-radius:50%;
-  background:var(--gray-800);border:1px solid var(--gray-700);
-  color:var(--gray-300);cursor:pointer;
-  display:flex;align-items:center;justify-content:center;
-  font-size:0.85rem;transition:all 0.15s;
-}
-.lightbox-close:hover{background:var(--gray-700);color:var(--white)}
-
-::-webkit-scrollbar{width:4px;height:4px}
-::-webkit-scrollbar-track{background:transparent}
-::-webkit-scrollbar-thumb{background:var(--gray-700);border-radius:4px}
-
-@media(max-width:520px){
-  .h1{font-size:1.8rem}
-  .tab-btn,.session-tab{font-size:.66rem;padding:7px 4px;gap:3px}
-  .choice-grid{grid-template-columns:1fr}
-}
+*{box-sizing:border-box;margin:0;padding:0;font-style:normal}
+:root{--bg:#0d0f12;--p1:#14171c;--p2:#1b1f26;--ln:#2a2f39;--tx:#ece9e2;--mu:#8d9199;--ac:#e8e2d0;--ok:#8fd4a8;--er:#f08a80;--w:#e5b567}
+html,body{height:100%}
+body{font:400 15px/1.55 'Instrument Sans',system-ui,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(75% 65% at 50% 45%,rgba(13,15,18,.78),rgba(13,15,18,.2) 100%)}
+button,input,textarea{font:inherit;color:inherit}
+.app{position:relative;z-index:1;min-height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;max-width:780px;width:100%;margin:0 auto}
+.logo{font:700 1.45rem 'Familjen Grotesk',sans-serif;letter-spacing:-.03em}.logo span{color:var(--mu);font-weight:500;margin-left:3px}
+.pill{display:flex;align-items:center;gap:8px;padding:6px 13px;border-radius:8px;background:rgba(20,23,28,.85);border:1px solid var(--ln);font-size:.8rem;color:var(--mu)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--mu)}.dot.wait{background:var(--w);animation:pulse 1.4s infinite}.dot.live{background:var(--ok)}
+@keyframes pulse{50%{opacity:.3}}
+main{flex:1;width:100%;max-width:780px;margin:0 auto;padding:0 24px 24px;display:flex;flex-direction:column}
+.view{display:none;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center}
+.view.on{display:flex;animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+h1{font:700 clamp(2.8rem,10vw,5.6rem)/.95 'Familjen Grotesk',sans-serif;letter-spacing:-.05em}
+h2{font:600 1.8rem 'Familjen Grotesk',sans-serif;letter-spacing:-.03em}
+.sub{color:var(--mu);max-width:440px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;border:1px solid var(--ln);background:rgba(20,23,28,.85);cursor:pointer;font-weight:600;transition:background .15s,border-color .15s,transform .1s}
+.btn:hover{background:var(--p2);border-color:#434a58}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn.pri{background:var(--ac);color:#0d0f12;border-color:transparent}.btn.pri:hover{background:#fff}
+.btn.sm{padding:8px 13px;font-size:.82rem;border-radius:8px}.btn.dng{color:var(--er)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,.choice:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#vw-landing{align-items:flex-start;text-align:left;gap:28px}
+#vw-landing .sub{font-size:1.05rem}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+.choice{display:flex;flex-direction:column;justify-content:flex-end;min-height:150px;text-align:left;padding:22px;border-radius:14px;background:rgba(20,23,28,.85);border:1px solid var(--ln);cursor:pointer;transition:background .2s,border-color .2s}
+.choice:first-child{background:var(--ac);color:#0d0f12;border-color:transparent}.choice:first-child span{color:#4a4638}
+.choice:hover{border-color:var(--ac)}.choice:first-child:hover{background:#fff}
+.choice b{display:block;font:600 1.45rem 'Familjen Grotesk',sans-serif;letter-spacing:-.03em;margin-bottom:4px}.choice span{color:var(--mu);font-size:.9rem}
+.trust{display:flex;gap:8px;flex-wrap:wrap;color:var(--mu);font-size:.82rem}
+.trust span{padding:4px 10px;border:1px solid var(--ln);border-radius:6px;background:rgba(20,23,28,.6)}
+.code{display:flex;gap:8px;justify-content:center}
+.code b{width:clamp(42px,12vw,58px);height:clamp(56px,15vw,76px);display:grid;place-items:center;border-radius:10px;background:var(--p1);border:1px solid var(--ln);font:600 clamp(1.8rem,6vw,2.6rem) 'Familjen Grotesk',sans-serif}
+.qr{padding:16px;border-radius:14px;background:#fff}.qr canvas,.qr img{display:block}
+.url{display:flex;align-items:center;gap:8px;width:100%;max-width:440px;padding:7px 7px 7px 14px;border-radius:10px;background:rgba(20,23,28,.85);border:1px solid var(--ln)}
+.url span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mu);font-size:.82rem;text-align:left}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#codeIn{width:100%;max-width:340px;text-align:center;font:600 2.4rem 'Familjen Grotesk',sans-serif;letter-spacing:.3em;padding:16px 8px 16px 20px;border-radius:12px;background:var(--p1);border:1px solid var(--ln)}
+.spin{width:40px;height:40px;border-radius:50%;border:3px solid var(--ln);border-top-color:var(--ac);animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+#vw-session{justify-content:flex-start;align-items:stretch;gap:12px;text-align:left;height:calc(100dvh - 96px);min-height:420px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:12px;background:rgba(20,23,28,.88);border:1px solid var(--ln)}
+.bar .l{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.9rem}.bar .r{display:flex;gap:6px}
+#feed{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:6px 2px;scroll-behavior:smooth}
+.empty{margin:auto;text-align:center;color:var(--mu);display:flex;flex-direction:column;gap:6px;max-width:280px}.empty b{font:600 1.3rem 'Familjen Grotesk',sans-serif;color:var(--tx)}
+.msg{max-width:86%;padding:12px 14px;border-radius:14px 14px 14px 4px;background:rgba(20,23,28,.92);border:1px solid var(--ln);align-self:flex-start;animation:in .25s}
+.msg.out{align-self:flex-end;background:rgba(232,226,208,.1);border-color:rgba(232,226,208,.3);border-radius:14px 14px 4px 14px}
+.meta{font-size:.72rem;color:var(--mu);margin-top:8px}
+.tx{white-space:pre-wrap;word-break:break-word;max-height:240px;overflow:auto}.tx a{color:var(--ac);word-break:break-all}
+.acts{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.msg img.pv{display:block;max-width:100%;max-height:260px;border-radius:10px;cursor:zoom-in}
+.msg audio,.msg video{width:100%;max-height:240px;border-radius:10px;display:block}
+.fl{display:flex;align-items:center;gap:12px}
+.ext{width:44px;height:44px;border-radius:8px;background:var(--p2);border:1px solid var(--ln);display:grid;place-items:center;font:600 .7rem 'Familjen Grotesk',sans-serif;letter-spacing:.04em;flex-shrink:0}
+.fl div{min-width:0}.fl b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.9rem}.fl span:not(.ext){font-size:.76rem;color:var(--mu)}
+.prog{height:3px;border-radius:3px;background:var(--ln);overflow:hidden;margin-top:10px;min-width:200px}.prog i{display:block;height:100%;width:0;background:var(--ac);transition:width .15s}
+.composer{display:flex;align-items:flex-end;gap:8px;padding:8px;border-radius:14px;background:rgba(20,23,28,.92);border:1px solid var(--ln)}
+.composer textarea{flex:1;min-width:0;resize:none;border:0;background:transparent;outline:0;padding:9px 6px;max-height:140px;line-height:1.5}
+.composer textarea::placeholder{color:var(--mu)}
+.composer .btn{align-self:flex-end}
+.drop{position:fixed;inset:12px;z-index:50;border:2px dashed var(--ac);border-radius:18px;background:rgba(13,15,18,.9);display:none;place-items:center;font:600 1.8rem 'Familjen Grotesk',sans-serif;pointer-events:none}.drop.on{display:grid}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);padding:10px 16px;border-radius:10px;background:var(--p2);border:1px solid var(--ln);opacity:0;transition:.25s;z-index:99;pointer-events:none;font-size:.88rem;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.toast.on{opacity:1;transform:translate(-50%,0)}.toast.err{border-color:var(--er)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:100;display:none;place-items:center;cursor:zoom-out}.lb.on{display:grid}.lb img{max-width:94vw;max-height:90vh;border-radius:8px}
+footer{position:relative;z-index:1;text-align:center;padding:14px;color:var(--mu);font-size:.8rem}footer b{color:var(--tx);font-weight:600}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:var(--ln);border-radius:6px}
+@media(max-width:480px){.choices{grid-template-columns:1fr}.choice{min-height:110px}.msg{max-width:94%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<canvas id="bg"></canvas>
+<div class="app">
+<header>
+  <div class="logo">Flux<span>api</span></div>
+  <div class="pill"><span class="dot" id="sdot"></span><span id="stxt">Not connected</span></div>
+</header>
+<main>
+  <section class="view on" id="vw-landing">
+    <h1>Send anything<br>to any device.</h1>
+    <p class="sub">Pair two devices with a QR code or a 6-digit code. Files, photos, audio, links and text go straight between them.</p>
+    <div class="choices">
+      <div class="choice" tabindex="0" role="button" id="goHost"><div><b>Start a session</b><span>Show a code and QR on this device</span></div></div>
+      <div class="choice" tabindex="0" role="button" id="goJoin"><div><b>Join a session</b><span>Type the code from another device</span></div></div>
+    </div>
+    <div class="trust"><span>No login</span><span>No server storage</span><span>Encrypted peer-to-peer</span></div>
+  </section>
 
-<div class="wrap">
-  <div class="hd">
-    <div class="hd-dot"></div>
-    <div class="hd-logo">Flux API</div>
-    <div class="hd-sep">/</div>
-    <div class="hd-tag">Any Device Sharing</div>
-  </div>
+  <section class="view" id="vw-host">
+    <h2>Scan or enter the code</h2>
+    <div class="qr"><div id="qr"></div></div>
+    <div class="code" id="code"></div>
+    <div class="url"><span id="url">Creating session…</span><button class="btn sm" id="copyUrl">Copy link</button></div>
+    <div class="row"><button class="btn sm" id="shareBtn">Share</button><button class="btn sm" data-home>Cancel</button></div>
+  </section>
 
-  <div class="stage">
+  <section class="view" id="vw-join">
+    <h2>Enter the 6-digit code</h2>
+    <p class="sub">It is shown on the device that started the session.</p>
+    <input id="codeIn" inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off" aria-label="Pairing code">
+    <div class="row"><button class="btn pri" id="joinBtn" disabled>Connect</button><button class="btn" data-home>Cancel</button></div>
+  </section>
 
-      <div id="vw-landing" class="view active" style="align-items:center">
-        <div class="col" style="align-items:center;gap:6px">
-          <span class="lbl tc">Any two devices</span>
-          <div class="h1 tc" style="font-size:1.8rem">Send files between devices</div>
-          <p class="sm muted tc" style="max-width:320px;line-height:1.6">Pair with a QR code or a 6-digit code. Files transfer directly between the two devices.</p>
-        </div>
+  <section class="view" id="vw-conn">
+    <div class="spin"></div><h2>Connecting…</h2><p class="sub">Opening a direct tunnel to the other device.</p>
+    <button class="btn sm" data-home>Cancel</button>
+  </section>
 
-        <div class="choice-grid" style="width:100%">
-          <div class="choice-card" onclick="goCreate()">
-            <div class="choice-ico"><i class="fas fa-qrcode"></i></div>
-            <div class="choice-title">Start a Session</div>
-            <div class="choice-sub">Generate a code &amp; QR<br>on this device</div>
-          </div>
-          <div class="choice-card" onclick="goJoinEntry()">
-            <div class="choice-ico"><i class="fas fa-keyboard"></i></div>
-            <div class="choice-title">Join a Session</div>
-            <div class="choice-sub">Enter a 6-digit code<br>from another device</div>
-          </div>
-        </div>
-
-        <p class="xs tc" style="color:var(--gray-600);font-family:var(--mono);line-height:1.7">
-          <i class="fas fa-lock" style="margin-right:4px"></i>
-          No login · No server storage · Point-to-point encrypted
-        </p>
+  <section class="view" id="vw-session">
+    <div class="bar">
+      <div class="l"><span class="dot live"></span>Session <span id="sess"></span></div>
+      <div class="r">
+        <button class="btn sm" id="dlAll" style="display:none">Save all</button>
+        <button class="btn sm" id="clr">Clear</button>
+        <button class="btn sm dng" id="end">End</button>
       </div>
-
-      <div id="vw-create-wait" class="view" style="align-items:center">
-        <div class="col" style="align-items:center;gap:20px;width:100%">
-
-          <div class="col" style="gap:6px;align-items:center">
-            <span class="lbl tc">Scan QR or share the code</span>
-            <div class="h1 tc" style="font-size:1.6rem">Waiting for a device to join</div>
-          </div>
-
-          <div class="qr-outer">
-            <div class="qr-inner"><div id="qrcode"></div></div>
-          </div>
-
-          <div class="row" style="gap:10px">
-            <div class="status-pill">
-              <div class="sdot wait"></div>
-              <span>Waiting for connection…</span>
-            </div>
-          </div>
-
-          <div class="col" style="align-items:center;gap:6px;width:100%">
-            <span class="lbl tc" style="margin:0">Pairing code</span>
-            <div class="mono" style="font-size:1.9rem;letter-spacing:.4em;font-weight:600" id="s-code">------</div>
-          </div>
-
-          <div class="copy-link-row">
-            <i class="fas fa-link" style="color:var(--gray-600);font-size:.75rem;flex-shrink:0"></i>
-            <span class="copy-link-url" id="share-url">Generating…</span>
-            <button class="btn btn-xs btn-copy" onclick="copyShareLink()">
-              <i class="fas fa-copy"></i> Copy
-            </button>
-          </div>
-
-          <button class="btn btn-ghost btn-sm" onclick="goLanding(true)"><i class="fas fa-arrow-left"></i> Cancel</button>
-        </div>
-      </div>
-
-      <div id="vw-join-entry" class="view" style="align-items:center">
-        <div class="col" style="align-items:center;gap:20px;width:100%">
-          <div class="col" style="gap:6px;align-items:center">
-            <span class="lbl tc">Enter the code shown on the other device</span>
-            <div class="h1 tc" style="font-size:1.6rem">Join a session</div>
-          </div>
-
-          <input class="code-input" id="join-code-in" inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off">
-
-          <button class="btn btn-white btn-w" onclick="submitJoinCode()">
-            <i class="fas fa-arrow-right-to-bracket"></i> Connect
-          </button>
-
-          <div class="divider-label" style="width:100%">or scan a QR code</div>
-          <p class="xs muted tc" style="line-height:1.6">Opening a shared Flux API link on this device will fill the code automatically.</p>
-
-          <button class="btn btn-ghost btn-sm" onclick="goLanding(false)"><i class="fas fa-arrow-left"></i> Cancel</button>
-        </div>
-      </div>
-
-      <div id="vw-connecting" class="view" style="align-items:center">
-        <div class="connecting-wrap">
-          <i class="fas fa-circle-nodes fa-2x spin" style="color:var(--gray-400)"></i>
-          <div class="h2">Connecting…</div>
-          <div class="status-pill">
-            <div class="sdot wait"></div>
-            <span>Establishing P2P tunnel</span>
-          </div>
-        </div>
-      </div>
-
-      <div id="vw-session" class="view">
-        <div class="row-sb" style="padding:10px 14px;background:var(--gray-900);border:1px solid var(--gray-800);border-radius:var(--r)">
-          <div class="row" style="gap:8px">
-            <div class="sdot live"></div>
-            <span class="mono xs" id="sess-lbl" style="color:var(--gray-300)">Connected</span>
-          </div>
-          <button class="btn btn-xs btn-danger" onclick="endSession()">
-            <i class="fas fa-power-off"></i> End
-          </button>
-        </div>
-
-        <div class="session-tabs">
-          <button class="session-tab active" onclick="switchSessionTab('send',this)"><i class="fas fa-paper-plane"></i> Send</button>
-          <button class="session-tab" onclick="switchSessionTab('inbox',this)"><i class="fas fa-inbox"></i> Inbox <span id="inbox-badge" class="mono xs" style="display:none"></span></button>
-        </div>
-
-        <div id="sp-send" class="session-panel active">
-          <div class="tabs">
-            <button class="tab-btn active" onclick="switchTab('text',this)"><i class="fas fa-font"></i> Text</button>
-            <button class="tab-btn" onclick="switchTab('image',this)"><i class="fas fa-image"></i> Image</button>
-            <button class="tab-btn" onclick="switchTab('audio',this)"><i class="fas fa-music"></i> Audio</button>
-            <button class="tab-btn" onclick="switchTab('file',this)"><i class="fas fa-paperclip"></i> Files</button>
-            <button class="tab-btn" onclick="switchTab('link',this)"><i class="fas fa-link"></i> Link</button>
-            <button class="tab-btn" onclick="switchTab('clip',this)"><i class="fas fa-clipboard"></i> Paste</button>
-          </div>
-
-          <div id="tab-text" class="tab-panel active">
-            <div>
-              <span class="lbl">Message / Code / Notes</span>
-              <textarea id="txt-in" rows="6" placeholder="Type or paste anything…"></textarea>
-            </div>
-            <div class="row-sb">
-              <span class="mono xs muted" id="char-count">0 chars</span>
-              <button class="btn btn-xs btn-ghost" onclick="clearText()"><i class="fas fa-eraser"></i></button>
-            </div>
-            <button class="btn btn-white btn-w" onclick="sendText()">
-              <i class="fas fa-paper-plane"></i> Send Text
-            </button>
-          </div>
-
-          <div id="tab-image" class="tab-panel">
-            <div class="drop-zone" id="drop-zone-img"
-                 ondragover="onDragImg(event,true)" ondragleave="onDragImg(event,false)" ondrop="onDropImg(event)">
-              <input type="file" accept="image/*" id="img-input" onchange="onImgChange(event)">
-              <div class="drop-icon"><i class="fas fa-image"></i></div>
-              <div class="drop-txt">Tap to select · <span>drop here</span><br>
-                <span style="font-size:.68rem;color:var(--gray-600)">JPG PNG GIF WEBP SVG · up to 50 MB</span>
-              </div>
-            </div>
-            <div id="img-preview-wrap" style="display:none">
-              <div style="background:var(--gray-900);border:1px solid var(--gray-800);border-radius:var(--r);overflow:hidden">
-                <img id="img-preview" style="width:100%;max-height:180px;object-fit:contain;display:block">
-              </div>
-              <div class="row-sb" style="margin-top:8px">
-                <span class="mono xs muted" id="img-name-lbl">—</span>
-                <button class="btn btn-xs btn-ghost" onclick="clearImg()"><i class="fas fa-xmark"></i></button>
-              </div>
-            </div>
-            <div class="prog-wrap" id="prog-wrap-img">
-              <div class="prog-bar"><div class="prog-fill" id="prog-fill-img"></div></div>
-              <div class="prog-txt" id="prog-txt-img">0%</div>
-            </div>
-            <button class="btn btn-white btn-w" id="send-img-btn" onclick="sendImage()">
-              <i class="fas fa-image"></i> Send Image
-            </button>
-          </div>
-
-          <div id="tab-audio" class="tab-panel">
-            <div class="drop-zone" id="drop-zone-aud"
-                 ondragover="onDragAud(event,true)" ondragleave="onDragAud(event,false)" ondrop="onDropAud(event)">
-              <input type="file" accept="audio/*" id="aud-input" onchange="onAudChange(event)">
-              <div class="drop-icon"><i class="fas fa-music"></i></div>
-              <div class="drop-txt">Tap to select · <span>drop here</span><br>
-                <span style="font-size:.68rem;color:var(--gray-600)">MP3 WAV OGG M4A FLAC · up to 50 MB</span>
-              </div>
-            </div>
-            <div id="aud-preview-wrap" style="display:none">
-              <div class="audio-player"><audio id="aud-preview" controls></audio></div>
-              <div class="row-sb" style="margin-top:8px">
-                <span class="mono xs muted" id="aud-name-lbl">—</span>
-                <button class="btn btn-xs btn-ghost" onclick="clearAud()"><i class="fas fa-xmark"></i></button>
-              </div>
-            </div>
-            <div class="prog-wrap" id="prog-wrap-aud">
-              <div class="prog-bar"><div class="prog-fill" id="prog-fill-aud"></div></div>
-              <div class="prog-txt" id="prog-txt-aud">0%</div>
-            </div>
-            <button class="btn btn-white btn-w" id="send-aud-btn" onclick="sendAudio()">
-              <i class="fas fa-music"></i> Send Audio
-            </button>
-          </div>
-
-          <div id="tab-file" class="tab-panel">
-            <div class="drop-zone" id="drop-zone"
-                 ondragover="onDrag(event,true)" ondragleave="onDrag(event,false)" ondrop="onDrop(event)">
-              <input type="file" multiple id="file-input" onchange="onFileChange(event)">
-              <div class="drop-icon"><i class="fas fa-cloud-arrow-up"></i></div>
-              <div class="drop-txt">Tap to select files · <span>drop here</span><br>
-                <span style="font-size:.68rem;color:var(--gray-600)">Any type · Unlimited files · 50 MB each</span>
-              </div>
-            </div>
-            <div id="file-list" class="file-list"></div>
-            <div id="batch-info" class="batch-info" style="display:none">
-              <i class="fas fa-layer-group" style="color:var(--gray-500)"></i>
-              <span id="batch-txt"></span>
-            </div>
-            <div class="prog-wrap" id="prog-wrap">
-              <div class="prog-bar"><div class="prog-fill" id="prog-fill"></div></div>
-              <div class="prog-txt" id="prog-txt">0%</div>
-            </div>
-            <div class="row">
-              <button class="btn btn-xs btn-ghost" onclick="clearFiles()" style="flex-shrink:0">
-                <i class="fas fa-trash-can"></i> Clear
-              </button>
-              <button class="btn btn-white btn-w" id="send-files-btn" onclick="sendFiles()">
-                <i class="fas fa-cloud-arrow-up"></i> Send All Files
-              </button>
-            </div>
-          </div>
-
-          <div id="tab-link" class="tab-panel">
-            <div>
-              <span class="lbl">URL</span>
-              <textarea id="link-in" rows="3" placeholder="https://…"></textarea>
-            </div>
-            <button class="btn btn-white btn-w" onclick="sendLink()">
-              <i class="fas fa-arrow-up-right-from-square"></i> Send Link
-            </button>
-          </div>
-
-          <div id="tab-clip" class="tab-panel">
-            <div style="text-align:center;padding:16px 0 4px">
-              <i class="fas fa-clipboard" style="font-size:2rem;color:var(--gray-600);margin-bottom:12px;display:block"></i>
-              <div class="sm" style="color:var(--gray-400);line-height:1.7">Reads your clipboard and sends<br>it directly to the other device.</div>
-            </div>
-            <button class="btn btn-white btn-w" onclick="sendClipboard()">
-              <i class="fas fa-clipboard-check"></i> Read &amp; Send
-            </button>
-          </div>
-        </div>
-
-        <div id="sp-inbox" class="session-panel">
-          <div class="stats-bar" id="stats-bar" style="display:none">
-            <div class="stat-chip" id="stat-text" style="display:none"><i class="fas fa-font"></i><span id="cnt-text">0</span> text</div>
-            <div class="stat-chip" id="stat-link" style="display:none"><i class="fas fa-link"></i><span id="cnt-link">0</span> links</div>
-            <div class="stat-chip" id="stat-image" style="display:none"><i class="fas fa-image"></i><span id="cnt-image">0</span> img</div>
-            <div class="stat-chip" id="stat-audio" style="display:none"><i class="fas fa-music"></i><span id="cnt-audio">0</span> audio</div>
-            <div class="stat-chip" id="stat-video" style="display:none"><i class="fas fa-video"></i><span id="cnt-video">0</span> video</div>
-            <div class="stat-chip" id="stat-file" style="display:none"><i class="fas fa-file"></i><span id="cnt-file">0</span> files</div>
-          </div>
-
-          <div class="filter-bar" id="filter-bar" style="display:none">
-            <button class="filter-btn on" onclick="setFilter('all',this)">All</button>
-            <button class="filter-btn" id="fb-text" onclick="setFilter('text',this)" style="display:none">Text</button>
-            <button class="filter-btn" id="fb-link" onclick="setFilter('link',this)" style="display:none">Links</button>
-            <button class="filter-btn" id="fb-image" onclick="setFilter('image',this)" style="display:none">Images</button>
-            <button class="filter-btn" id="fb-audio" onclick="setFilter('audio',this)" style="display:none">Audio</button>
-            <button class="filter-btn" id="fb-video" onclick="setFilter('video',this)" style="display:none">Video</button>
-            <button class="filter-btn" id="fb-file" onclick="setFilter('file',this)" style="display:none">Files</button>
-          </div>
-
-          <div id="rcv-list" class="rcv-list">
-            <div class="empty-state" id="empty-msg">
-              <div class="empty-icon"><i class="fas fa-inbox"></i></div>
-              <div class="mono xs" style="color:var(--gray-600)">Nothing yet — send from the other device</div>
-            </div>
-          </div>
-
-          <div class="row">
-            <button class="btn btn-w btn-sm" onclick="clearInbox()">
-              <i class="fas fa-trash-can"></i> Clear
-            </button>
-            <button class="btn btn-w btn-sm" onclick="downloadAll()" id="dl-all-btn" style="display:none">
-              <i class="fas fa-download"></i> Download All
-            </button>
-          </div>
-        </div>
-      </div>
-
-  </div>
+    </div>
+    <div id="feed"><div class="empty" id="empty"><b>Nothing shared yet</b><span>Type a message, attach files, or drop them anywhere on this page.</span></div></div>
+    <div class="composer">
+      <button class="btn sm" id="attach">Attach</button>
+      <button class="btn sm" id="pasteBtn">Paste</button>
+      <textarea id="msg" rows="1" placeholder="Message, link or notes…"></textarea>
+      <button class="btn pri" id="sendBtn">Send</button>
+    </div>
+    <input type="file" id="fileIn" multiple hidden>
+  </section>
+</main>
+<footer>Developed by <b>Samartha Gs</b></footer>
 </div>
-
-<footer>
-  <span class="ft-text ft-credit">Developed by <b>Samartha Gs</b></span>
-</footer>
-
-<div class="toast" id="toast">
-  <i class="fas fa-circle-info fa-sm" style="opacity:.5;flex-shrink:0"></i>
-  <span id="toast-txt"></span>
-</div>
-
-<div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-xmark"></i></button>
-  <img id="lb-img" src="" alt="">
-</div>
+<div class="drop" id="drop">Drop files to send</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="lb" id="lb"><img id="lbImg" alt=""></div>
 
 <script>
+const $=s=>document.querySelector(s),CH=15*1024,MAX=200*1048576,PFX='flux-';
+const ICE=[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:global.stun.twilio.com:3478'},
+{urls:'turn:openrelay.metered.ca:80',username:'openrelayproject',credential:'openrelayproject'},
+{urls:'turn:openrelay.metered.ca:443',username:'openrelayproject',credential:'openrelayproject'}];
+const hydrate=()=>{};
+let peer,conn,code='',tmo,busy=false,count=0;const items={},inbox={},q=[];
 
-
-const CHUNK = 16 * 1024;
-
-let peer=null, conn=null, role=null, session='',
-    activeTab='text', pendingFiles=[], pendingImg=null, pendingAud=null,
-    rcvCount=0, activeFilter='all';
-
-const typeCounts = {text:0,link:0,image:0,audio:0,video:0,file:0};
-let inFile=null, inChunks=[], inRcv=0;
-const allReceived = [];
-
-const genCode = () => String(Math.floor(100000 + Math.random() * 900000));
-
-window.addEventListener('load', () => {
-  const params = new URLSearchParams(location.search);
-  const codeParam = params.get('code');
-
-  if (codeParam && /^\d{6}$/.test(codeParam)) {
-    document.getElementById('join-code-in').value = codeParam;
-    goJoinEntry();
-    connectAsJoiner(codeParam);
-  } else {
-    goLanding(false);
-  }
-
-  document.getElementById('txt-in').addEventListener('input', function () {
-    document.getElementById('char-count').textContent = this.value.length + ' chars';
-  });
-
-  const codeIn = document.getElementById('join-code-in');
-  codeIn.addEventListener('input', function(){ this.value = this.value.replace(/\D/g,'').slice(0,6); });
-  codeIn.addEventListener('keydown', e => { if(e.key==='Enter') submitJoinCode(); });
-});
-
-function goLanding(teardown){
-  if(teardown) teardownPeer();
-  showView('vw-landing');
-}
-
-function goCreate(){
-  initHost();
-}
-
-function goJoinEntry(){
-  showView('vw-join-entry');
-  setTimeout(()=>document.getElementById('join-code-in')?.focus(),50);
-}
-
-function submitJoinCode(){
-  const v = document.getElementById('join-code-in').value.trim();
-  if(!/^\d{6}$/.test(v)){ toast('fa-triangle-exclamation','Enter the 6-digit code'); return; }
-  connectAsJoiner(v);
-}
-
-function teardownPeer(){
-  if(conn){try{conn.close()}catch(e){}}
-  if(peer){try{peer.destroy()}catch(e){}}
-  conn=null;peer=null;inFile=null;inChunks=[];inRcv=0;
-}
-
-function initHost() {
-  role='host';
-  session = genCode();
-  showView('vw-create-wait');
-  document.getElementById('s-code').textContent = session.slice(0,3)+' '+session.slice(3);
-
-  peer = new Peer(session, {
-    config:{
-      iceServers:[
-        {urls:'stun:stun.l.google.com:19302'},
-        {urls:'stun:stun1.l.google.com:19302'},
-        {urls:'stun:stun2.l.google.com:19302'},
-        {urls:'stun:global.stun.twilio.com:3478'},
-      ]
-    }
-  });
-
-  peer.on('open', id => {
-    renderQR(id);
-    const url = location.origin + location.pathname + '?code=' + id;
-    document.getElementById('share-url').textContent = url;
-  });
-
-  peer.on('connection', c => {
-    conn = c;
-    bindConn();
-  });
-
-  peer.on('error', err => {
-    if (err.type === 'unavailable-id') { peer.destroy(); initHost(); }
-    else toast('fa-triangle-exclamation','Error: ' + err.type);
-  });
-}
-
-function renderQR(code) {
-  const url = location.origin + location.pathname + '?code=' + code;
-  document.getElementById('qrcode').innerHTML = '';
-  new QRCode(document.getElementById('qrcode'), {
-    text:url, width:188, height:188,
-    colorDark:'#000', colorLight:'#fff',
-    correctLevel:QRCode.CorrectLevel.M
-  });
-}
-
-function copyShareLink() {
-  const url = location.origin + location.pathname + '?code=' + session;
-  navigator.clipboard.writeText(url).then(() => toast('fa-check','Link copied!'));
-}
-
-function connectAsJoiner(code) {
-  role='joiner';
-  session = code;
-  showView('vw-connecting');
-
-  peer = new Peer({
-    config:{
-      iceServers:[
-        {urls:'stun:stun.l.google.com:19302'},
-        {urls:'stun:stun1.l.google.com:19302'},
-      ]
-    }
-  });
-
-  peer.on('open', () => {
-    conn = peer.connect(code, {reliable:true});
-    bindConn();
-  });
-
-  peer.on('error', err => {
-    if(err.type==='peer-unavailable') toast('fa-circle-exclamation','Session not found — check the code');
-    else toast('fa-triangle-exclamation','Error: '+err.type);
-    goJoinEntry();
-  });
-}
-
-function endSession() {
-  teardownPeer();
-  resetSessionState();
-  goLanding(false);
-}
-
-function bindConn() {
-  conn.on('open', () => {
-    document.getElementById('sess-lbl').textContent = 'Connected · code '+session.slice(0,3)+' '+session.slice(3);
-    showView('vw-session');
-    switchSessionTab('send', document.querySelector('.session-tab'));
-    toast('fa-check','Connected!');
-  });
-  conn.on('data', handleData);
-  conn.on('close', () => {
-    toast('fa-power-off','Device disconnected');
-    teardownPeer();
-    resetSessionState();
-    goLanding(false);
-  });
-  conn.on('error', err => {
-    toast('fa-circle-exclamation','Connection error');
-  });
-}
-
-function handleData(data) {
-  if(!data) return;
-  if(data.type==='TEXT') appendRcv('text', data);
-  else if(data.type==='LINK') appendRcv('link', data);
-  else if(data.type==='FILE_META'){
-    inFile=data; inChunks=new Array(data.totalChunks); inRcv=0;
-  } else if(data.type==='FILE_CHUNK'){
-    if(inFile){ inChunks[data.idx]=data.chunk; inRcv++; }
-  } else if(data.type==='FILE_END'){
-    if(inFile){
-      const blob=new Blob(inChunks,{type:inFile.mime});
-      const url=URL.createObjectURL(blob);
-      let kind='file';
-      if(/^image\//.test(inFile.mime)) kind='image';
-      else if(/^audio\//.test(inFile.mime)) kind='audio';
-      else if(/^video\//.test(inFile.mime)) kind='video';
-      appendRcv(kind,{name:inFile.name,size:inFile.size,mime:inFile.mime,url});
-      inFile=null; inChunks=[]; inRcv=0;
-    }
-  }
-}
-
-function appendRcv(kind, payload) {
-  rcvCount++;
-  typeCounts[kind]=(typeCounts[kind]||0)+1;
-  const badge=document.getElementById('inbox-badge');
-  badge.style.display='inline';
-  badge.textContent='('+rcvCount+')';
-
-  const em=document.getElementById('empty-msg');
-  if(em) em.remove();
-
-  if(payload.url && payload.name){
-    allReceived.push({url:payload.url, name:payload.name});
-    document.getElementById('dl-all-btn').style.display='';
-  }
-
-  updateStatsUI();
-
-  const list=document.getElementById('rcv-list');
-  const ts=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:'2-digit'});
-  const el=document.createElement('div');
-  el.className='rcv-item type-'+kind;
-  el.dataset.kind=kind;
-
-  if(kind==='text'){
-    const pre=document.createElement('div');
-    pre.className='rcv-content';
-    pre.textContent=payload.content;
-    el.innerHTML=`<div class="rcv-type-badge"><i class="fas fa-font"></i> Text</div>`;
-    el.appendChild(pre);
-    const actions=document.createElement('div');
-    actions.className='rcv-actions';
-    const copyBtn=document.createElement('button');
-    copyBtn.className='btn btn-xs btn-copy';
-    copyBtn.innerHTML='<i class="fas fa-copy"></i> Copy';
-    copyBtn.onclick=()=>doCopyBtn(copyBtn,payload.content);
-    actions.appendChild(copyBtn);
-    const ts_div=document.createElement('div');
-    ts_div.className='rcv-ts'; ts_div.textContent=ts;
-    el.appendChild(actions); el.appendChild(ts_div);
-
-  } else if(kind==='link'){
-    const linkEsc=esc(payload.content);
-    el.innerHTML=`
-      <div class="rcv-type-badge"><i class="fas fa-link"></i> Link</div>
-      <div class="rcv-content"><a class="rcv-link" href="${linkEsc}" target="_blank" rel="noopener">${linkEsc}</a></div>
-      <div class="rcv-actions">
-        <button class="btn btn-xs btn-copy" onclick="doCopy(this,${JSON.stringify(payload.content)})">
-          <i class="fas fa-copy"></i> Copy
-        </button>
-        <a class="btn btn-xs btn-ok" href="${linkEsc}" target="_blank" rel="noopener">
-          <i class="fas fa-arrow-up-right-from-square"></i> Open
-        </a>
-      </div>
-      <div class="rcv-ts">${ts}</div>`;
-
-  } else if(kind==='image'){
-    const nameEsc=esc(payload.name);
-    el.innerHTML=`
-      <div class="rcv-type-badge"><i class="fas fa-image"></i> Image · ${humanSize(payload.size)}</div>
-      <div class="mono xs muted">${nameEsc}</div>
-      <img class="rcv-img" src="${payload.url}" alt="${nameEsc}" onclick="openLightbox('${payload.url}')">
-      <div class="rcv-actions">
-        <a class="btn btn-xs btn-white" href="${payload.url}" download="${nameEsc}">
-          <i class="fas fa-download"></i> Download
-        </a>
-        <button class="btn btn-xs" onclick="openLightbox('${payload.url}')">
-          <i class="fas fa-expand"></i> Fullscreen
-        </button>
-      </div>
-      <div class="rcv-ts">${ts}</div>`;
-
-  } else if(kind==='audio'){
-    const nameEsc=esc(payload.name);
-    el.innerHTML=`
-      <div class="rcv-type-badge"><i class="fas fa-music"></i> Audio · ${humanSize(payload.size)}</div>
-      <div class="mono xs muted">${nameEsc}</div>
-      <div class="audio-player"><audio controls style="width:100%"><source src="${payload.url}" type="${payload.mime}"></audio></div>
-      <div class="rcv-actions">
-        <a class="btn btn-xs btn-white" href="${payload.url}" download="${nameEsc}">
-          <i class="fas fa-download"></i> Download
-        </a>
-      </div>
-      <div class="rcv-ts">${ts}</div>`;
-
-  } else if(kind==='video'){
-    const nameEsc=esc(payload.name);
-    el.innerHTML=`
-      <div class="rcv-type-badge"><i class="fas fa-video"></i> Video · ${humanSize(payload.size)}</div>
-      <div class="mono xs muted">${nameEsc}</div>
-      <video controls style="width:100%;max-height:210px;border-radius:8px;background:#000;margin-top:8px;display:block;border:1px solid var(--gray-800)">
-        <source src="${payload.url}" type="${payload.mime}">
-      </video>
-      <div class="rcv-actions">
-        <a class="btn btn-xs btn-white" href="${payload.url}" download="${nameEsc}">
-          <i class="fas fa-download"></i> Download
-        </a>
-      </div>
-      <div class="rcv-ts">${ts}</div>`;
-
-  } else {
-    const nameEsc=esc(payload.name);
-    el.innerHTML=`
-      <div class="rcv-type-badge">${fileIconFA(payload.name)} File · ${humanSize(payload.size)}</div>
-      <div class="mono xs muted">${nameEsc}</div>
-      <div class="rcv-actions">
-        <a class="btn btn-xs btn-white" href="${payload.url}" download="${nameEsc}">
-          <i class="fas fa-download"></i> Download
-        </a>
-        <button class="btn btn-xs btn-copy" onclick="doCopy(this,${JSON.stringify(payload.name)})">
-          <i class="fas fa-copy"></i> Name
-        </button>
-      </div>
-      <div class="rcv-ts">${ts}</div>`;
-  }
-
-  el.style.display=(activeFilter==='all'||activeFilter===kind)?'':'none';
-  list.insertBefore(el,list.firstChild);
-  toast('fa-inbox', (payload.name||kind)+' received');
-}
-
-function updateStatsUI(){
-  const bar=document.getElementById('stats-bar');
-  const fbar=document.getElementById('filter-bar');
-  bar.style.display=rcvCount>0?'flex':'none';
-
-  const types=['text','link','image','audio','video','file'];
-  let hasMultiple=0;
-  types.forEach(t=>{
-    const v=typeCounts[t]||0;
-    const chip=document.getElementById('stat-'+t);
-    const fb=document.getElementById('fb-'+t);
-    if(chip) chip.style.display=v>0?'':'none';
-    if(fb) fb.style.display=v>0?'':'none';
-    const cnt=document.getElementById('cnt-'+t);
-    if(cnt) cnt.textContent=v;
-    if(v>0) hasMultiple++;
-  });
-  fbar.style.display=(rcvCount>0&&hasMultiple>1)?'flex':'none';
-}
-
-function setFilter(type,btn){
-  activeFilter=type;
-  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('on'));
-  btn.classList.add('on');
-  document.querySelectorAll('.rcv-item').forEach(el=>{
-    const k=el.dataset.kind;
-    el.style.display=(type==='all'||type===k)?'':'none';
-  });
-}
-
-function clearInbox() {
-  if(!confirm('Clear all received items?')) return;
-  resetInboxUI();
-}
-
-function resetInboxUI(){
-  rcvCount=0; Object.keys(typeCounts).forEach(k=>typeCounts[k]=0);
-  activeFilter='all'; allReceived.length=0;
-  document.getElementById('rcv-list').innerHTML=`
-    <div class="empty-state" id="empty-msg">
-      <div class="empty-icon"><i class="fas fa-inbox"></i></div>
-      <div class="mono xs" style="color:var(--gray-600)">Nothing yet — send from the other device</div>
-    </div>`;
-  const badge=document.getElementById('inbox-badge');
-  badge.style.display='none'; badge.textContent='';
-  document.getElementById('stats-bar').style.display='none';
-  document.getElementById('filter-bar').style.display='none';
-  document.getElementById('dl-all-btn').style.display='none';
-}
-
-function resetSessionState(){
-  resetInboxUI();
-  pendingFiles=[];pendingImg=null;pendingAud=null;
-  renderFileList();updateBatchInfo();clearImg();clearAud();clearText();
-  document.getElementById('link-in').value='';
-}
-
-async function downloadAll() {
-  if(!allReceived.length){ toast('fa-triangle-exclamation','Nothing to download'); return; }
-  for(const item of allReceived){
-    const a=document.createElement('a');
-    a.href=item.url; a.download=item.name||'file';
-    a.click();
-    await sleep(200);
-  }
-  toast('fa-download',`Downloading ${allReceived.length} file(s)…`);
-}
-
-function switchSessionTab(name,btn){
-  document.querySelectorAll('.session-tab').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.session-panel').forEach(p=>p.classList.remove('active'));
-  document.getElementById('sp-'+name).classList.add('active');
-}
-
-function sendText(){
-  if(!conn?.open){toast('fa-triangle-exclamation','Not connected');return}
-  const v=document.getElementById('txt-in').value.trim();
-  if(!v){toast('fa-triangle-exclamation','Nothing to send');return}
-  conn.send({type:'TEXT',content:v});
-  document.getElementById('txt-in').value='';
-  document.getElementById('char-count').textContent='0 chars';
-  toast('fa-paper-plane','Text sent');
-}
-
-function clearText(){
-  document.getElementById('txt-in').value='';
-  document.getElementById('char-count').textContent='0 chars';
-}
-
-function sendLink(){
-  if(!conn?.open){toast('fa-triangle-exclamation','Not connected');return}
-  let v=document.getElementById('link-in').value.trim();
-  if(!v){toast('fa-triangle-exclamation','Enter a URL');return}
-  if(!/^https?:\/\//i.test(v)) v='https://'+v;
-  conn.send({type:'LINK',content:v});
-  document.getElementById('link-in').value='';
-  toast('fa-link','Link sent');
-}
-
-async function sendSingleFile(file,progFill,progTxt,progWrap){
-  if(file.size>50*1024*1024){toast('fa-triangle-exclamation',file.name+' exceeds 50 MB');return false}
-  const buf=await file.arrayBuffer();
-  const total=Math.ceil(buf.byteLength/CHUNK);
-  if(total===0) return false;
-  progWrap.classList.add('on');
-  conn.send({type:'FILE_META',name:file.name,size:file.size,mime:file.type,totalChunks:total});
-  for(let i=0;i<total;i++){
-    conn.send({type:'FILE_CHUNK',idx:i,chunk:buf.slice(i*CHUNK,(i+1)*CHUNK)});
-    const pct=Math.round(((i+1)/total)*100);
-    progFill.style.width=pct+'%'; progTxt.textContent=pct+'%';
-    if(i%8===0) await tick();
-  }
-  conn.send({type:'FILE_END'});
-  await sleep(500);
-  progWrap.classList.remove('on'); progFill.style.width='0%';
-  return true;
-}
-
-async function sendImage(){
-  if(!conn?.open){toast('fa-triangle-exclamation','Not connected');return}
-  if(!pendingImg){toast('fa-triangle-exclamation','No image selected');return}
-  const btn=document.getElementById('send-img-btn');
-  btn.disabled=true; btn.innerHTML='<i class="fas fa-circle-notch fa-spin"></i> Sending…';
-  const ok=await sendSingleFile(pendingImg,
-    document.getElementById('prog-fill-img'),
-    document.getElementById('prog-txt-img'),
-    document.getElementById('prog-wrap-img'));
-  btn.disabled=false; btn.innerHTML='<i class="fas fa-image"></i> Send Image';
-  if(ok){clearImg();toast('fa-image','Image sent')}
-}
-
-async function sendAudio(){
-  if(!conn?.open){toast('fa-triangle-exclamation','Not connected');return}
-  if(!pendingAud){toast('fa-triangle-exclamation','No audio selected');return}
-  const btn=document.getElementById('send-aud-btn');
-  btn.disabled=true; btn.innerHTML='<i class="fas fa-circle-notch fa-spin"></i> Sending…';
-  const ok=await sendSingleFile(pendingAud,
-    document.getElementById('prog-fill-aud'),
-    document.getElementById('prog-txt-aud'),
-    document.getElementById('prog-wrap-aud'));
-  btn.disabled=false; btn.innerHTML='<i class="fas fa-music"></i> Send Audio';
-  if(ok){clearAud();toast('fa-music','Audio sent')}
-}
-
-async function sendFiles(){
-  if(!conn?.open){toast('fa-triangle-exclamation','Not connected');return}
-  if(!pendingFiles.length){toast('fa-triangle-exclamation','No files selected');return}
-  const btn=document.getElementById('send-files-btn');
-  btn.disabled=true; btn.innerHTML='<i class="fas fa-circle-notch fa-spin"></i> Sending…';
-  const prog=document.getElementById('prog-wrap');
-  const fill=document.getElementById('prog-fill');
-  const ptxt=document.getElementById('prog-txt');
-  prog.classList.add('on');
-
-  for(let fi=0;fi<pendingFiles.length;fi++){
-    const file=pendingFiles[fi];
-    if(file.size>50*1024*1024){toast('fa-triangle-exclamation',file.name+' over 50 MB — skipped');continue}
-    const buf=await file.arrayBuffer();
-    const total=Math.ceil(buf.byteLength/CHUNK);
-    if(total===0) continue;
-    conn.send({type:'FILE_META',name:file.name,size:file.size,mime:file.type,totalChunks:total});
-    for(let i=0;i<total;i++){
-      conn.send({type:'FILE_CHUNK',idx:i,chunk:buf.slice(i*CHUNK,(i+1)*CHUNK)});
-      const pct=Math.round((fi/pendingFiles.length+((i+1)/total/pendingFiles.length))*100);
-      fill.style.width=pct+'%';
-      ptxt.textContent=`${pct}% — ${file.name} (${fi+1}/${pendingFiles.length})`;
-      if(i%8===0) await tick();
-    }
-    conn.send({type:'FILE_END'});
-    await sleep(100);
-  }
-
-  fill.style.width='100%'; ptxt.textContent='All files sent!';
-  await sleep(700);
-  prog.classList.remove('on'); fill.style.width='0%';
-  pendingFiles=[];renderFileList();updateBatchInfo();
-  btn.disabled=false; btn.innerHTML='<i class="fas fa-cloud-arrow-up"></i> Send All Files';
-  toast('fa-cloud-arrow-up','Files sent');
-}
-
-async function sendClipboard(){
-  if(!conn?.open){toast('fa-triangle-exclamation','Not connected');return}
-  try{
-    const txt=await navigator.clipboard.readText();
-    if(!txt?.trim()){toast('fa-triangle-exclamation','Clipboard is empty');return}
-    conn.send({type:'TEXT',content:txt});
-    toast('fa-clipboard-check','Clipboard sent');
-  }catch(e){
-    toast('fa-triangle-exclamation','Clipboard denied — needs HTTPS');
-  }
-}
-
-function onDragImg(e,over){e.preventDefault();document.getElementById('drop-zone-img').classList.toggle('drag-over',over)}
-function onDropImg(e){e.preventDefault();onDragImg(e,false);const f=e.dataTransfer.files[0];if(f&&/^image\//.test(f.type))setImg(f);else toast('fa-triangle-exclamation','Not an image')}
-function onImgChange(e){if(e.target.files[0])setImg(e.target.files[0]);e.target.value=''}
-function setImg(file){pendingImg=file;const url=URL.createObjectURL(file);document.getElementById('img-preview').src=url;document.getElementById('img-name-lbl').textContent=file.name+' — '+humanSize(file.size);document.getElementById('img-preview-wrap').style.display='block'}
-function clearImg(){pendingImg=null;document.getElementById('img-preview').src='';document.getElementById('img-preview-wrap').style.display='none'}
-
-function onDragAud(e,over){e.preventDefault();document.getElementById('drop-zone-aud').classList.toggle('drag-over',over)}
-function onDropAud(e){e.preventDefault();onDragAud(e,false);const f=e.dataTransfer.files[0];if(f&&/^audio\//.test(f.type))setAud(f);else toast('fa-triangle-exclamation','Not an audio file')}
-function onAudChange(e){if(e.target.files[0])setAud(e.target.files[0]);e.target.value=''}
-function setAud(file){pendingAud=file;const url=URL.createObjectURL(file);document.getElementById('aud-preview').src=url;document.getElementById('aud-name-lbl').textContent=file.name+' — '+humanSize(file.size);document.getElementById('aud-preview-wrap').style.display='block'}
-function clearAud(){pendingAud=null;document.getElementById('aud-preview').src='';document.getElementById('aud-preview-wrap').style.display='none'}
-
-function onDrag(e,over){e.preventDefault();document.getElementById('drop-zone').classList.toggle('drag-over',over)}
-function onDrop(e){e.preventDefault();onDrag(e,false);addFiles(e.dataTransfer.files)}
-function onFileChange(e){addFiles(e.target.files);e.target.value=''}
-function addFiles(list){Array.from(list).forEach(f=>pendingFiles.push(f));renderFileList();updateBatchInfo()}
-function removeFile(i){pendingFiles.splice(i,1);renderFileList();updateBatchInfo()}
-function clearFiles(){pendingFiles=[];renderFileList();updateBatchInfo()}
-
-function renderFileList(){
-  document.getElementById('file-list').innerHTML=
-    pendingFiles.map((f,i)=>`
-      <div class="file-item">
-        <span class="fi-icon">${fileIconFA(f.name)}</span>
-        <span class="fi-name">${esc(f.name)}</span>
-        <span class="fi-size">${humanSize(f.size)}</span>
-        <button class="fi-rm" onclick="removeFile(${i})"><i class="fas fa-xmark"></i></button>
-      </div>`).join('');
-}
-
-function updateBatchInfo(){
-  const bi=document.getElementById('batch-info');
-  const bt=document.getElementById('batch-txt');
-  if(pendingFiles.length>0){
-    const total=pendingFiles.reduce((a,f)=>a+f.size,0);
-    bt.textContent=`${pendingFiles.length} file${pendingFiles.length>1?'s':''} · ${humanSize(total)} total`;
-    bi.style.display='flex';
-  } else {
-    bi.style.display='none';
-  }
-}
-
-function switchTab(name,btn){
-  activeTab=name;
-  document.querySelectorAll('#sp-send .tab-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('#sp-send .tab-panel').forEach(p=>p.classList.remove('active'));
-  document.getElementById('tab-'+name).classList.add('active');
-}
-
-function openLightbox(src){document.getElementById('lb-img').src=src;document.getElementById('lightbox').classList.add('on')}
-function closeLightbox(){document.getElementById('lightbox').classList.remove('on')}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
-
-function showView(id){
-  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-}
-
-async function doCopy(btn,text){
-  try{
-    await navigator.clipboard.writeText(text);
-    const orig=btn.innerHTML;
-    btn.innerHTML='<i class="fas fa-check"></i> Copied';
-    setTimeout(()=>{btn.innerHTML=orig},1800);
-  }catch{toast('fa-circle-exclamation','Copy failed')}
-}
-
-async function doCopyBtn(btn,text){
-  try{
-    await navigator.clipboard.writeText(text);
-    const orig=btn.innerHTML;
-    btn.innerHTML='<i class="fas fa-check"></i> Copied';
-    setTimeout(()=>{btn.innerHTML=orig},1800);
-  }catch{toast('fa-circle-exclamation','Copy failed')}
-}
-
-function esc(s){
-  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
-
-function toast(icon,msg){
-  const el=document.getElementById('toast');
-  el.querySelector('i').className='fas '+icon+' fa-sm';
-  document.getElementById('toast-txt').textContent=msg;
-  el.classList.add('on');
-  clearTimeout(el._t);
-  el._t=setTimeout(()=>el.classList.remove('on'),2800);
-}
-
-function fileIconFA(name){
-  const ext=(name.split('.').pop()||'').toLowerCase();
-  const map={
-    pdf:'<i class="fas fa-file-pdf"></i>',
-    doc:'<i class="fas fa-file-word"></i>',docx:'<i class="fas fa-file-word"></i>',
-    xls:'<i class="fas fa-file-excel"></i>',xlsx:'<i class="fas fa-file-excel"></i>',
-    ppt:'<i class="fas fa-file-powerpoint"></i>',pptx:'<i class="fas fa-file-powerpoint"></i>',
-    jpg:'<i class="fas fa-file-image"></i>',jpeg:'<i class="fas fa-file-image"></i>',
-    png:'<i class="fas fa-file-image"></i>',gif:'<i class="fas fa-file-image"></i>',
-    webp:'<i class="fas fa-file-image"></i>',svg:'<i class="fas fa-file-image"></i>',
-    mp3:'<i class="fas fa-file-audio"></i>',wav:'<i class="fas fa-file-audio"></i>',
-    ogg:'<i class="fas fa-file-audio"></i>',m4a:'<i class="fas fa-file-audio"></i>',flac:'<i class="fas fa-file-audio"></i>',
-    mp4:'<i class="fas fa-file-video"></i>',mov:'<i class="fas fa-file-video"></i>',webm:'<i class="fas fa-file-video"></i>',
-    zip:'<i class="fas fa-file-zipper"></i>',rar:'<i class="fas fa-file-zipper"></i>',gz:'<i class="fas fa-file-zipper"></i>',
-    txt:'<i class="fas fa-file-lines"></i>',md:'<i class="fas fa-file-lines"></i>',
-    js:'<i class="fas fa-file-code"></i>',ts:'<i class="fas fa-file-code"></i>',
-    py:'<i class="fas fa-file-code"></i>',html:'<i class="fas fa-file-code"></i>',
-    css:'<i class="fas fa-file-code"></i>',json:'<i class="fas fa-file-code"></i>',sh:'<i class="fas fa-file-code"></i>',
-  };
-  return map[ext]||'<i class="fas fa-file"></i>';
-}
-
-function humanSize(b){
-  if(b<1024) return b+' B';
-  if(b<1048576) return (b/1024).toFixed(1)+' KB';
-  return (b/1048576).toFixed(1)+' MB';
-}
-
-const tick=()=>new Promise(r=>setTimeout(r,0));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const size=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':b<1073741824?(b/1048576).toFixed(1)+' MB':(b/1073741824).toFixed(2)+' GB';
+const isUrl=t=>/^(https?:\/\/|www\.)\S+\.\S+$/i.test(t);
+const ext=n=>n.includes('.')?n.split('.').pop().slice(0,4).toUpperCase():'FILE';
+const href=t=>/^https?:/i.test(t)?t:'https://'+t;
+function kindOf(m,n){m=m||'';if(/^image\//.test(m)||/\.(png|jpe?g|gif|webp|svg|avif|bmp)$/i.test(n))return'image';if(/^audio\//.test(m)||/\.(mp3|wav|ogg|m4a|flac|aac)$/i.test(n))return'audio';if(/^video\//.test(m)||/\.(mp4|mov|webm|mkv)$/i.test(n))return'video';return'file'}
+function toast(t,err){const e=$('#toast');e.textContent=t;e.className='toast on'+(err?' err':'');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2600)}
+function view(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='vw-'+id))}
+function status(s){$('#sdot').className='dot '+(s==='live'?'live':s==='wait'?'wait':'');$('#stxt').textContent={live:'Connected',wait:'Waiting…',off:'Not connected'}[s]}
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}}
+const shareLink=()=>location.href.split(/[?#]/)[0]+'?code='+code;
+const fmtCode=c=>c.slice(0,3)+' '+c.slice(3);
+
+function kill(){const c=conn,p=peer;conn=peer=null;clearTimeout(tmo);try{c&&c.close()}catch(e){}try{p&&p.destroy()}catch(e){}}
+function reset(){Object.values(items).forEach(m=>m.url&&URL.revokeObjectURL(m.url));for(const k in items)delete items[k];for(const k in inbox)delete inbox[k];q.length=0;count=0;clearFeed()}
+function clearFeed(){$('#feed').innerHTML='<div class="empty" id="empty"><b>Nothing shared yet</b><span>Type a message, attach files, or drop them anywhere on this page.</span></div>';hydrate($('#feed'));$('#dlAll').style.display='none'}
+function home(){kill();reset();status('off');view('landing')}
+
+function host(){
+  kill();code=String(Math.floor(100000+Math.random()*900000));status('wait');view('host');
+  $('#code').innerHTML=code.split('').map(d=>`<b>${d}</b>`).join('');$('#url').textContent='Creating session…';
+  const p=peer=new Peer(PFX+code,{config:{iceServers:ICE}});
+  p.on('open',()=>{const u=shareLink();$('#url').textContent=u;$('#qr').innerHTML='';new QRCode($('#qr'),{text:u,width:200,height:200,colorDark:'#0c0f14',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M})});
+  p.on('connection',c=>{if(conn&&conn.open){c.close();return}conn=c;bind(c)});
+  p.on('disconnected',()=>{try{p.reconnect()}catch(e){}});
+  p.on('error',e=>{if(e.type==='unavailable-id'){host();return}toast('Connection error: '+e.type,1)});
+}
+function join(c){
+  kill();code=c;view('conn');status('wait');
+  const p=peer=new Peer({config:{iceServers:ICE}});
+  tmo=setTimeout(()=>{kill();status('off');toast('Could not connect. Check the code and try again.',1);view('join')},25000);
+  p.on('open',()=>{conn=p.connect(PFX+c,{reliable:true});bind(conn)});
+  p.on('error',e=>{kill();status('off');toast(e.type==='peer-unavailable'?'Session not found. Check the code.':'Connection error: '+e.type,1);view('join')});
+}
+function bind(c){
+  c.on('open',()=>{clearTimeout(tmo);$('#sess').textContent=fmtCode(code);view('session');status('live');toast('Connected')});
+  c.on('data',onData);
+  c.on('close',()=>{if(c!==conn)return;toast('The other device disconnected',1);home()});
+  c.on('error',()=>toast('Connection error',1));
+}
+
+function body(m){
+  const meta=`<div class="meta">${m.dir==='out'?'You':'Other device'} · ${m.time}${m.size?' · '+size(m.size):''}</div>`;
+  const dl=`<a class="btn sm" href="${m.url}" download="${esc(m.name||'file')}">Save</a>`;
+  if(m.kind==='text')return`<div class="tx">${esc(m.content)}</div><div class="acts"><button class="btn sm" data-a="copy">Copy</button></div>${meta}`;
+  if(m.kind==='link')return`<div class="tx"><a href="${esc(href(m.content))}" target="_blank" rel="noopener noreferrer">${esc(m.content)}</a></div><div class="acts"><button class="btn sm" data-a="copy">Copy</button><a class="btn sm" href="${esc(href(m.content))}" target="_blank" rel="noopener noreferrer">Open</a></div>${meta}`;
+  const head=`<div class="fl"><span class="ext">${esc(ext(m.name))}</span><div><b>${esc(m.name)}</b><span>${size(m.size)}</span></div></div>`;
+  if(m.pending)return`${head}<div class="prog"><i></i></div>${meta}`;
+  if(m.kind==='image')return`<img class="pv" src="${m.url}" alt="${esc(m.name)}" data-a="lb"><div class="acts">${dl}</div>${meta}`;
+  if(m.kind==='audio')return`${head}<div style="margin-top:10px"><audio controls src="${m.url}"></audio></div><div class="acts">${dl}</div>${meta}`;
+  if(m.kind==='video')return`${head}<div style="margin-top:10px"><video controls playsinline src="${m.url}"></video></div><div class="acts">${dl}</div>${meta}`;
+  return`${head}<div class="acts">${dl}</div>${meta}`;
+}
+function fill(m){m.el.innerHTML=body(m);hydrate(m.el);$('#dlAll').style.display=Object.values(items).some(x=>x.url&&!x.pending)?'':'none'}
+function push(dir,m){
+  m.dir=dir;m.time=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});items[m.id]=m;
+  const e=$('#empty');e&&e.remove();
+  const el=m.el=document.createElement('div');el.className='msg '+dir;el.dataset.id=m.id;$('#feed').appendChild(el);fill(m);
+  $('#feed').scrollTop=1e9;return m;
+}
+function prog(m,f){const b=m.el&&m.el.querySelector('.prog i');if(b)b.style.width=Math.round((f==null?m.got/m.total:f)*100)+'%'}
+
+function onData(d){
+  if(!d||!d.t)return;
+  if(d.t==='text')push('in',{id:d.id,kind:isUrl(d.c)?'link':'text',content:d.c});
+  else if(d.t==='meta'){const m={id:d.id,kind:kindOf(d.mime,d.name),name:d.name,size:d.size,mime:d.mime,pending:1,parts:new Array(d.total),got:0,total:d.total};inbox[d.id]=m;push('in',m)}
+  else if(d.t==='chunk'){const m=inbox[d.id];if(!m)return;m.parts[d.i]=d.d;m.got++;if(m.got%6===0||m.got===m.total)prog(m)}
+  else if(d.t==='end'){const m=inbox[d.id];if(!m)return;m.url=URL.createObjectURL(new Blob(m.parts,{type:m.mime}));m.parts=null;m.pending=0;delete inbox[d.id];fill(m);toast(m.name+' received')}
+}
+
+const live=()=>{if(!conn||!conn.open){toast('Not connected',1);return false}return true};
+function sendText(t){
+  t=(t||$('#msg').value).trim();if(!t||!live())return;
+  const id=uid();conn.send({t:'text',id,c:t});push('out',{id,kind:isUrl(t)?'link':'text',content:t});
+  $('#msg').value='';grow();
+}
+async function drain(){const dc=conn&&conn.dataChannel;while(dc&&dc.bufferedAmount>1048576){if(!conn||!conn.open)throw new Error('closed');await sleep(15)}}
+async function sendFile(f){
+  if(f.size>MAX){toast(f.name+' is over 200 MB',1);return}
+  const id=uid(),total=Math.ceil(f.size/CH);
+  const m=push('out',{id,kind:kindOf(f.type,f.name),name:f.name,size:f.size,mime:f.type,pending:1,url:URL.createObjectURL(f)});
+  try{
+    conn.send({t:'meta',id,name:f.name,size:f.size,mime:f.type||'application/octet-stream',total});
+    for(let i=0;i<total;i++){
+      const d=await f.slice(i*CH,(i+1)*CH).arrayBuffer();await drain();
+      conn.send({t:'chunk',id,i,d});
+      if(i%8===0||i===total-1)prog(m,(i+1)/total);
+    }
+    conn.send({t:'end',id});m.pending=0;fill(m);
+  }catch(e){m.el.remove();toast('Transfer of '+f.name+' failed',1)}
+}
+async function pump(){if(busy)return;busy=true;while(q.length&&conn&&conn.open)await sendFile(q.shift());busy=false}
+function sendFiles(list){const a=[...list];if(!a.length||!live())return;q.push(...a);pump()}
+
+function grow(){const t=$('#msg');t.style.height='auto';t.style.height=Math.min(t.scrollHeight,140)+'px'}
+
+$('#goHost').onclick=host;$('#goJoin').onclick=()=>{view('join');setTimeout(()=>$('#codeIn').focus(),50)};
+['#goHost','#goJoin'].forEach(s=>$(s).onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.target.click()}});
+document.querySelectorAll('[data-home]').forEach(b=>b.onclick=home);
+$('#codeIn').oninput=e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,6);$('#joinBtn').disabled=e.target.value.length!==6};
+$('#codeIn').onkeydown=e=>{if(e.key==='Enter'&&!$('#joinBtn').disabled)$('#joinBtn').click()};
+$('#joinBtn').onclick=()=>join($('#codeIn').value);
+$('#copyUrl').onclick=async()=>toast(await copyText(shareLink())?'Link copied':'Copy failed',0);
+$('#shareBtn').onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Join my Flux session',text:'Pairing code '+fmtCode(code),url:shareLink()})}catch(e){}}else toast(await copyText(shareLink())?'Link copied':'Copy failed')};
+$('#end').onclick=home;
+$('#clr').onclick=()=>{if(confirm('Clear everything in this session?')){reset()}};
+$('#sendBtn').onclick=()=>sendText();
+$('#attach').onclick=()=>$('#fileIn').click();
+$('#fileIn').onchange=e=>{sendFiles(e.target.files);e.target.value=''};
+$('#pasteBtn').onclick=async()=>{try{const t=await navigator.clipboard.readText();t&&t.trim()?sendText(t):toast('Clipboard is empty',1)}catch(e){toast('Clipboard blocked. Press Ctrl+V in the message box instead.',1)}};
+$('#msg').oninput=grow;
+$('#msg').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendText()}};
+$('#dlAll').onclick=async()=>{const a=Object.values(items).filter(m=>m.url&&!m.pending&&m.kind!=='text'&&m.kind!=='link'&&m.dir==='in');if(!a.length)return toast('No received files to save',1);for(const m of a){const l=document.createElement('a');l.href=m.url;l.download=m.name;document.body.appendChild(l);l.click();l.remove();await sleep(350)}};
+$('#feed').onclick=async e=>{
+  const t=e.target.closest('[data-a]');if(!t)return;const m=items[t.closest('.msg').dataset.id];
+  if(t.dataset.a==='copy')toast(await copyText(m.content)?'Copied':'Copy failed');
+  if(t.dataset.a==='lb'){$('#lbImg').src=m.url;$('#lb').classList.add('on')}
+};
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#lb').classList.remove('on')});
+document.addEventListener('paste',e=>{if(!$('#vw-session').classList.contains('on'))return;const f=e.clipboardData&&e.clipboardData.files;if(f&&f.length){e.preventDefault();sendFiles(f)}});
+let dc=0;const inSess=()=>$('#vw-session').classList.contains('on');
+addEventListener('dragenter',e=>{if(inSess()&&e.dataTransfer&&[...e.dataTransfer.types].includes('Files')){dc++;$('#drop').classList.add('on')}});
+addEventListener('dragleave',()=>{if(inSess()&&--dc<=0){dc=0;$('#drop').classList.remove('on')}});
+addEventListener('dragover',e=>e.preventDefault());
+addEventListener('drop',e=>{e.preventDefault();dc=0;$('#drop').classList.remove('on');if(inSess()&&e.dataTransfer.files.length)sendFiles(e.dataTransfer.files)});
+addEventListener('beforeunload',()=>{try{conn&&conn.close()}catch(e){}});
+
+(function(){
+const c=$('#bg'),x=c.getContext('2d'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let w,h,ps,t=0;
+function rs(){w=c.width=innerWidth;h=c.height=innerHeight;x.fillStyle='#0d0f12';x.fillRect(0,0,w,h);ps=Array.from({length:Math.min(260,w*h/6000|0)},()=>({x:Math.random()*w,y:Math.random()*h,a:Math.random()*200}))}
+function f(){x.fillStyle='rgba(13,15,18,.06)';x.fillRect(0,0,w,h);x.strokeStyle='rgba(176,186,202,.2)';x.lineWidth=1;x.beginPath();
+for(const p of ps){const a=Math.sin(p.x*.0032+t)*2+Math.cos(p.y*.0038-t*.8)*2,nx=p.x+Math.cos(a)*1.5,ny=p.y+Math.sin(a)*1.5;x.moveTo(p.x,p.y);x.lineTo(nx,ny);p.x=nx;p.y=ny;if(++p.a>280||nx<0||nx>w||ny<0||ny>h){p.x=Math.random()*w;p.y=Math.random()*h;p.a=0}}
+x.stroke();t+=.0005}
+rs();addEventListener('resize',rs);
+if(rm){for(let i=0;i<500;i++)f()}else{(function l(){f();requestAnimationFrame(l)})()}
+})();
+const c0=new URLSearchParams(location.search).get('code');
+if(c0&&/^\d{6}$/.test(c0)){$('#codeIn').value=c0;$('#joinBtn').disabled=false;join(c0)}
 </script>
 </body>
 </html>
